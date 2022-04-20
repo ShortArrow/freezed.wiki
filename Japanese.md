@@ -4,9 +4,9 @@
 
 [<img src="https://raw.githubusercontent.com/rrousselGit/provider/master/resources/flutter_favorite.png" width="200" />](https://flutter.dev/docs/development/packages-and-plugins/favorites)
 
-Welcome to [Freezed], yet another code generator for data-classes/unions/pattern-matching/cloning.
+[Freezed]へようこそ！このコードジェネレータは、「データクラス/ユニオン/パターンマッチング/クローン」のためのもう一つのコードジェネレータです。
 
-# Motivation
+# モチベーション
 
 Dart is awesome, but defining a "model" can be tedious. We may have to:
 
