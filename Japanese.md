@@ -8,7 +8,7 @@
 
 # モチベーション
 
-Dart is awesome, but defining a "model" can be tedious. We may have to:
+Dart は素晴らしいですが、 defining a "model" can be tedious. We may have to:
 
 - define a constructor + the properties
 - override `toString`, `operator ==`, `hashCode`
