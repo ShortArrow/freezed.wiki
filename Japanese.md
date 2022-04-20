@@ -8,26 +8,27 @@
 
 # モチベーション
 
-Dart は素晴らしいですが、「モデル」を定義するのは面倒です。We may have to:
+Dart は素晴らしいですが、「モデル」を定義するのは退屈になりがちです。We may have to:
 
-- define a constructor + the properties
-- override `toString`, `operator ==`, `hashCode`
-- implement a `copyWith` method to clone the object
-- handling de/serialization
+- コンストラクタとプロパティの定義
+- `toString`, `operator ==`, `hashCode`のオーバーライド
+- オブジェクトを複製するための `copyWith` メソッドを実装
+- デシリアライズのハンドリング
 
-On top of that, Dart is also missing features such as union types and pattern-matching.
+その上、Dartにはユニオン型やパターンマッチングなどの機能も欠けています。
 
-Implementing all of this can take hundreds of lines, which are error-prone
-and the readability of your model significantly.
+これらをすべて実装すると数百行になり、エラーが発生しやすくなります。
+そして、モデルの可読性が著しく低下します。
 
-Freezed tries to fix that by implementing most of this for you, allowing you
-to focus on the definition of your model.
+Freezedは、このような問題を解決するために、あなたに代わってそのほとんどを実装します。
 
-| Before                          | After                          |
+モデルの定義に集中するために。
+
+| 前                          | 後                          |
 | ------------------------------- | ------------------------------ |
 | ![before](resources/before.png) | ![before](resources/after.png) |
 
-# Index
+# 目次
 
 - [Motivation](#motivation)
 - [Index](#index)
